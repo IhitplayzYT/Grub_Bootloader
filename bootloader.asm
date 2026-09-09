@@ -114,7 +114,7 @@ getCHS:
     and al,0x80
     cmp al,0x80
     je .chs
-    dec cx,
+    dec cx
     jz .err
     add bx,0x10
     jmp .loop1 
